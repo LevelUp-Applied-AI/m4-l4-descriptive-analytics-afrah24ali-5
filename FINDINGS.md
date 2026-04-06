@@ -38,3 +38,15 @@
 ## 🧪 Hypothesis Test Results
 
 ### Test 1: "Internships → Higher GPA"
+
+
+
+Challenge.py 
+
+- A strong positive correlation (r=0.64) was found between study hours and GPA, indicating that increased study time is associated with better academic performance.
+
+- Attendance showed almost no correlation with GPA (r=0.045), suggesting that attendance alone does not strongly influence grades.
+
+- ANOVA results (p=0.82) indicate no significant difference in GPA across departments.
+
+- Chi-square test (p=0.30) shows no significant relationship between department and scholarship status.

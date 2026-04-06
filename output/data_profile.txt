@@ -1,6 +1,7 @@
 DATA PROFILE
 Shape: (2000, 10)
-Data Types:
+
+Types:
 student_id                str
 department                str
 semester                  str
@@ -12,7 +13,8 @@ has_internship            str
 commute_minutes       float64
 scholarship               str
 dtype: object
-Missing Values:
+
+Missing:
 student_id              0
 department              0
 semester                0
@@ -24,7 +26,8 @@ has_internship          0
 commute_minutes       181
 scholarship           389
 dtype: int64
-Missing Percentages:
+
+Missing %:
 student_id             0.00
 department             0.00
 semester               0.00

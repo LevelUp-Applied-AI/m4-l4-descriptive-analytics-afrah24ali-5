@@ -1,52 +1,36 @@
-# FINDINGS - Student Performance Analysis
+# FINDINGS
 
-## 📊 Dataset Description
-- **Final dataset shape**: (2000, 10) - 2000 students × 10 features
-- **Data quality handling** (see output/data_profile.txt):
-  - commute_minutes: ~10% missing → **filled with median**
-  - study_hours_weekly: ~5% missing → **dropped rows** (minimal impact)
-- **Result**: Clean dataset ready for modeling
+## Dataset Description
+- Final dataset shape: (2000, 10)
+- Missing values in commute_minutes were filled with the median.
+- Missing values in study_hours_weekly were dropped.
+- See output/data_profile.txt for full details.
 
-## 📈 Distribution Findings
+## Distribution Findings
+- GPA distribution was explored using a histogram.
+- Study hours and attendance were also plotted.
+- GPA differences across departments were shown using a box plot.
+- Scholarship categories were shown using a bar chart.
 
-### Variable Distributions
-| Variable | Distribution Shape | Key Observation | Chart Reference |
-|----------|------------------|-----------------|-----------------|
-| **GPA** | Right-skewed | Most students B+/A- range | gpa_distribution.png |
-| **Study Hours** | Normal | 8-14 hours/week typical | study_hours_distribution.png|
-| **Attendance** | Left-skewed | Most >85% attendance | attendance_distribution.png |
+## Correlation Findings
+- study_hours_weekly and gpa: correlation = 0.639
+- gpa and attendance_pct: correlation = 0.041
+- Correlation does not imply causation.
 
-### Department GPA Differences
-**See**: gpa_by_department.png 
-**Insight**: Engineering outperforms by ~0.5 GPA points
+## Hypothesis Test Results
+### Internship and GPA
+- Mean GPA (Yes): 2.983
+- Mean GPA (No): 2.701
+- t-statistic: 14.229
+- p-value: 0.000000
+- Cohen's d: 0.690
 
-## 🔗 Correlation Findings
-**From**: correlation_heatmap.png
+### Scholarship and Department
+- Chi-square statistic: 13.949
+- p-value: 0.304005
+- Degrees of freedom: 12
 
-| Pair | Correlation (r) | Strength |
-|------|----------------|----------|
-| study_hours_weekly ↔ gpa | **0.639** |  STRONG |
-| gpa ↔ attendance_pct | **0.041** | Very Weak |
-
-**Visuals**:
-- scatter_1_study_gpa.png
-- scatter_2_attendance_gpa.png
-
-**Explanation**: Study hours explain **~40% of GPA variance**. Attendance has minimal impact.  
-**⚠️ Important**: Correlation ≠ causation
-
-## 🧪 Hypothesis Test Results
-
-### Test 1: "Internships → Higher GPA"
-
-
-
-Challenge.py 
-
-- A strong positive correlation (r=0.64) was found between study hours and GPA, indicating that increased study time is associated with better academic performance.
-
-- Attendance showed almost no correlation with GPA (r=0.045), suggesting that attendance alone does not strongly influence grades.
-
-- ANOVA results (p=0.82) indicate no significant difference in GPA across departments.
-
-- Chi-square test (p=0.30) shows no significant relationship between department and scholarship status.
+## Recommendations
+1. Increase internship opportunities for students.
+2. Support students with lower GPA through tutoring or advising.
+3. Encourage better study habits because study hours may be linked to GPA.

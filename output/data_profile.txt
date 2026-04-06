@@ -1,0 +1,40 @@
+Shape: (2000, 10)
+
+Types:
+student_id                str
+department                str
+semester                  str
+course_load             int64
+study_hours_weekly    float64
+gpa                   float64
+attendance_pct        float64
+has_internship            str
+commute_minutes       float64
+scholarship               str
+dtype: object
+
+Missing:
+student_id              0
+department              0
+semester                0
+course_load             0
+study_hours_weekly      0
+gpa                     0
+attendance_pct          0
+has_internship          0
+commute_minutes       181
+scholarship           389
+dtype: int64
+
+Missing %:
+student_id             0.00
+department             0.00
+semester               0.00
+course_load            0.00
+study_hours_weekly     0.00
+gpa                    0.00
+attendance_pct         0.00
+has_internship         0.00
+commute_minutes        9.05
+scholarship           19.45
+dtype: float64

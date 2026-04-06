@@ -1,0 +1,11 @@
+,missing_count,missing_pct,unique_values,dtype
+student_id,0,0.0,1611,str
+department,0,0.0,5,str
+semester,0,0.0,3,str
+course_load,0,0.0,4,int64
+study_hours_weekly,0,0.0,262,float64
+gpa,0,0.0,213,float64
+attendance_pct,0,0.0,453,float64
+has_internship,0,0.0,2,str
+commute_minutes,0,0.0,57,float64
+scholarship,0,0.0,4,str
